@@ -1,3 +1,9 @@
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My Topic Subtitle](#My-Topic-Subtitle)
+
 [dariagrinic@gmail.com](mailto:dariagrinic@gmail.com)
 
-Welcome to the jubilant-octo-parakeet wiki!
+| col1 | col2 | col3 |
+--- | --- | ---
+
